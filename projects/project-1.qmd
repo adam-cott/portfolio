@@ -51,7 +51,7 @@ Vanilla HTML/CSS/JS, Python Flask (Vercel serverless functions), Supabase (Postg
   </a>
 </div>
 
-<iframe src="https://spendtrackr-five.vercel.app/"
+<iframe src="https://spendtrackr-five.vercel.app/" loading="lazy" title="SpendTrackr live demo"
         style="width:390px; height:844px; max-width:100%; border:none;"
         tabindex="-1"
         allowfullscreen>

@@ -47,7 +47,7 @@ Next.js 16, TypeScript, Tailwind CSS, Supabase, YouTube Data API, OpenAI (option
   </a>
 </div>
 
-<iframe src="https://nba7.vercel.app"
+<iframe src="https://nba7.vercel.app" loading="lazy" title="NBA News Hub live demo"
         style="width:100%; height:900px; border:none;"
         tabindex="-1"
         allowfullscreen>

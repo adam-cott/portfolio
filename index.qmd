@@ -15,6 +15,9 @@ title-block-banner: false
 <a href="https://github.com/adam-cott" class="btn btn-outline-primary btn-sm" target="_blank">
   <i class="fab fa-github"></i> GitHub
 </a>
+<a href="mailto:adam.b.cottrell@gmail.com" class="btn btn-outline-primary btn-sm">
+  <i class="fa-solid fa-envelope"></i> Email
+</a>
 
 :::
 

@@ -47,7 +47,7 @@ React (Vite), Firebase (Firestore + Cloud Messaging), GitHub Actions (cron), Ope
   </a>
 </div>
 
-<iframe src="https://weather-watcher-theta.vercel.app/"
+<iframe src="https://weather-watcher-theta.vercel.app/" loading="lazy" title="Home Weather Watch live demo"
         style="width:390px; height:844px; max-width:100%; border:none;"
         tabindex="-1"
         allowfullscreen>

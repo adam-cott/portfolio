@@ -248,6 +248,11 @@ body:has(.hero-banner) > #quarto-content > #quarto-document-content > .quarto-ti
   justify-content: center;
 }
 
+.quarto-title-block .description {
+  text-align: center;
+  color: var(--ink-muted);
+}
+
 // ---- Footer ----
 .nav-footer {
   margin-top: 3rem;

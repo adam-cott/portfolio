@@ -4,6 +4,13 @@ project:
 
 website:
   title: ""
+  site-url: https://adam-cott.github.io/portfolio/
+  description: "BYU Strategic Management student focused on product and program management. Projects I've built, with live demos."
+  image: https://adam-cott.github.io/portfolio/images/profile.jpg
+  open-graph:
+    site-name: Adam Cottrell
+  twitter-card:
+    card-style: summary
   favicon: images/favicon.png
   navbar:
     background: "#2B2118"

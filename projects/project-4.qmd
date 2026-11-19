@@ -1,5 +1,6 @@
 ---
 title: "NBA News Hub"
+description: "Hit a real data wall building fan-sentiment-matched NBA news, and knew when to stop."
 date: "2026-02-05"
 categories: [Next.js, Supabase, YouTube API, Vercel]
 ---

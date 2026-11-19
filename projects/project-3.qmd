@@ -1,5 +1,6 @@
 ---
 title: "Home Weather Watch"
+description: "Built a fully automated rain alert, on a whim, on a road trip."
 date: "2026-06-08"
 categories: [React, Firebase, GitHub Actions, Vercel]
 ---

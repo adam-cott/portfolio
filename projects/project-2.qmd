@@ -1,5 +1,6 @@
 ---
 title: "SSC Map"
+description: "Mapped 418 student deals so I'd actually use the card I paid for."
 date: "2025-03-10"
 categories: [React, Leaflet, Firebase, Vercel]
 ---

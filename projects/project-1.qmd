@@ -1,5 +1,6 @@
 ---
 title: "SpendTrackr"
+description: "Turned a three-step manual receipt routine into one tap."
 date: "2025-01-29"
 categories: [Flask, Supabase, OCR, Vercel]
 ---

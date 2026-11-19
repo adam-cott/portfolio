@@ -1,8 +1,10 @@
 # Portfolio — Project Guide
 
-**Local path:** `C:\Users\adamb\OneDrive\Desktop\Portfolio\portfolio`
+**Local path:** `C:\Users\adamb\OneDrive\Desktop\PM Projects\Portfolio Site\portfolio`
 **GitHub repo:** https://github.com/adam-cott/portfolio
-**Live site:** Deployed via GitHub Pages (auto-deploys on push to `main`)
+**Live site:** https://adam-cott.github.io/portfolio/ (GitHub Pages, auto-deploys on push to `main` via `.github/workflows/publish.yml`)
+
+Note: this site deploys to GitHub Pages, not Vercel. "Pushed to `main` and the Action passed" = done.
 
 ---
 
@@ -10,13 +12,13 @@
 
 | Layer | Choice |
 |---|---|
-| Framework | [Quarto](https://quarto.org/) — markdown-based static site |
-| Theme | Cosmo (Bootstrap-based) |
-| Custom styles | `styles.css` |
-| Icons | Font Awesome 6.4.0 (CDN) |
-| Deploy | GitHub Pages via `.github/workflows/` CI/CD |
+| Framework | [Quarto](https://quarto.org/) 1.8 — markdown (`.qmd`) static site |
+| Theme | Cosmo (Bootstrap) + `custom.scss` overrides |
+| Fonts | Fraunces (headings), Work Sans (body), IBM Plex Mono (meta) — Google Fonts, loaded in `_quarto.yml` |
+| Icons | Font Awesome 6.4.0 (CDN, loaded in `_quarto.yml`) |
+| Deploy | GitHub Actions → GitHub Pages |
 
-Build output goes to `_site/`. Never manually edit files inside `_site/` — it is auto-generated.
+Build output goes to `_site/` (git-ignored, auto-generated). Never edit it by hand.
 
 ---
 
@@ -24,118 +26,87 @@ Build output goes to `_site/`. Never manually edit files inside `_site/` — it 
 
 ```
 portfolio/
-├── index.qmd           # Homepage — hero banner, bio, skills, featured projects
-├── about.qmd           # About page — extended personal bio
-├── problems.qmd        # "Problems I'm Exploring" page (currently hidden from nav)
-├── _quarto.yml         # Site config — nav, theme, format settings
-├── styles.css          # All custom CSS (teal theme, hero banner, problem cards, etc.)
-├── images/
-│   ├── profile.jpg     # Profile photo used in hero banner on home + about pages
-│   └── favicon.png     # Browser tab icon
+├── _quarto.yml         # Site config: navbar, theme, fonts/icons in header
+├── custom.scss         # All custom styling (warm paper/clay theme)
+├── index.qmd           # Home: hero, bio sections, Featured Projects cards
+├── about.qmd           # About: same hero + longer bio
+├── problems.qmd        # "Problems I'm Exploring" — HIDDEN from nav
+├── images/             # profile.jpg, favicon.png
 ├── projects/
-│   ├── project-1.qmd  # SpendTrackr (LIVE — shown in nav)
-│   ├── project-2.qmd  # (exists but commented out in nav)
-│   ├── project-3.qmd  # (exists but commented out in nav)
-│   ├── project-4.qmd  # (exists but commented out in nav)
-│   ├── project-5.qmd  # (exists but commented out in nav)
-│   └── project-6.qmd  # (exists but commented out in nav)
-├── _site/              # Auto-generated build output — do not edit manually
-├── .github/workflows/  # CI/CD for GitHub Pages auto-deploy
-└── CLAUDE.md           # This file
+│   ├── project-1.qmd   # SpendTrackr          (live, in nav)
+│   ├── project-2.qmd   # SSC Map              (live, in nav)
+│   ├── project-3.qmd   # Home Weather Watch   (live, in nav)
+│   ├── project-4.qmd   # NBA News Hub         (live, in nav)
+│   ├── project-5.qmd   # placeholder template (commented out of nav)
+│   └── project-6.qmd   # placeholder template (commented out of nav)
+└── .github/workflows/publish.yml
 ```
 
 ---
 
-## Navigation (\_quarto.yml)
+## Design System (`custom.scss`)
 
-Current navbar state:
-- **Home** (`index.qmd`) — visible
-- **About** (`about.qmd`) — visible
-- **Problems I'm Exploring** (`problems.qmd`) — **HIDDEN** (commented out)
-- **Projects** dropdown — visible
-  - SpendTrackr (`projects/project-1.qmd`) — visible
-  - project-2 through project-6 — commented out
-
-### To restore "Problems I'm Exploring":
-Uncomment these two lines in `_quarto.yml` under `website.navbar.left`:
-```yaml
-#- href: problems.qmd
-#  text: Problems I'm Exploring
-```
-
-### To add a project to the nav:
-Uncomment the relevant line(s) under the Projects dropdown menu in `_quarto.yml`.
-
----
-
-## Design System (styles.css)
-
-**Color palette — Professional Teal Theme:**
+Warm "paper and clay" theme. Colors are SCSS defaults plus CSS variables on `:root`:
 
 | Variable | Hex | Use |
 |---|---|---|
-| `--primary-teal` | `#0A7C7A` | Buttons, links, accents |
-| `--accent-teal` | `#4A9D9C` | Hover states |
-| `--dark-teal` | `#064E4D` | Headings, navbar background |
-| `--light-teal` | `#E0F2F1` | Backgrounds, borders, card fills |
-| `--charcoal` | `#2C3E50` | Body text |
-| `--medium-gray` | `#6B7280` | Secondary text |
+| `--ink` | `#2B2118` | Body text, headings, navbar background |
+| `--ink-muted` | `#6B5D4C` | Secondary text, meta lines |
+| `--clay` | `#B5541F` | Primary accent: links, buttons, card hover |
+| `--clay-dark` | `#8F4118` | Hover states |
+| `--page` | `#F3EDE3` | Page background |
+| `--band` | `#EAE1D3` | Hero band, footer |
+| `--card` | `#F9F5EC` | Card fill |
+| `--hairline` | `#D6C7AF` | Borders |
 
-**Key CSS classes:**
-- `.hero-banner` — centered card with teal gradient background; used on home + about pages
-- `.problem-card` — white card with left teal border; used on problems page
-- `.g-col-12.g-col-md-6.card` — project card on homepage
-
----
-
-## Pages
-
-### index.qmd — Homepage
-- Hero banner with `images/profile.jpg` (280px circle), name, LinkedIn + GitHub buttons
-- Sections: "Turning Strategy Into Execution", Background, What You'll Find Here, Skills, Featured Projects
-- Featured Projects card links to SpendTrackr (`projects/project-1.qmd`)
-- LinkedIn: https://www.linkedin.com/in/adam-cottrell-759344265/
-- GitHub: https://github.com/adam-cott
-
-### about.qmd — About
-- Same hero banner layout as homepage
-- Extended bio: BYU Strategic Management, TA for STRAT 392, LA missionary (2 years, fluent Spanish), tech interest
-- Personal: hiking, guitar, singing, U.S. national parks goal
-
-### problems.qmd — Problems I'm Exploring
-- Currently hidden from nav (see above to restore)
-- 5 problem cards: Explaining Meaningful Work Simply, Deciding What Matters Most, Making Frameworks Feel Real, Small Things That Slow You Down, Knowing When Good Enough Is Good Enough
-
-### projects/project-1.qmd — SpendTrackr
-- Stack: JavaScript, HTML/CSS, Supabase (PostgreSQL + auth + storage), Vercel, PWA, OCR, Gmail API
-- Live app: https://spendtrackr-five.vercel.app/
-- GitHub: https://github.com/adam-cott/spendtrackr
-- Features: OCR receipt scanning, 529 vs non-529 expense tracking, PIN security, Gmail notifications, cloud sync
+Key classes:
+- `.hero-banner` — full-width band with photo, name, LinkedIn/GitHub buttons (home + about). Hides the default Quarto title block on that page.
+- `.g-col-12.g-col-md-6` (+ `.card`) — project card on the home page
+- `.meta-line` — small uppercase mono line (tech stack on cards)
+- `.problem-card` — used by `problems.qmd` but **no longer styled** in `custom.scss`; add styles back before un-hiding that page.
 
 ---
 
-## Common Commands
+## Project Page Pattern
+
+Every live project page follows the same structure — keep new ones consistent:
+
+1. Front matter: `title`, `date`, `categories` (tech stack chips)
+2. `## The Problem` → `## What I Built and Why` → `## How It Went` → `## What I'd Do Differently` → `## Tech Stack` → `## Live Product Demo`
+3. Demo section: "Open App in New Tab" (`btn-primary`) + "View source on GitHub" (`btn-outline-dark`), then an `<iframe>` of the live app. Mobile-only apps use `width:390px; height:844px` (phone size); desktop apps use `width:100%`.
+
+Live apps:
+| Page | App | Repo |
+|---|---|---|
+| SpendTrackr | https://spendtrackr-five.vercel.app/ (demo PIN `0000`, sandbox account) | adam-cott/spendtrackr |
+| SSC Map | https://sscmapapp.vercel.app/ | adam-cott/sscmapapp |
+| Home Weather Watch | https://weather-watcher-theta.vercel.app/ | adam-cott/weather_watcher |
+| NBA News Hub | https://nba7.vercel.app | adam-cott/nba7 |
+
+### To add a project
+1. Fill in `projects/project-5.qmd` using the pattern above
+2. Uncomment its line under the Projects menu in `_quarto.yml` and set the menu text
+3. Add a card to Featured Projects in `index.qmd`
+
+### To restore "Problems I'm Exploring"
+Uncomment the `problems.qmd` lines under `website.navbar.left` in `_quarto.yml` (and restyle `.problem-card` first).
+
+---
+
+## Commands
 
 ```bash
-# Preview site locally (requires Quarto CLI installed)
-quarto preview
-
-# Build site
-quarto render
-
-# Publish (Quarto's built-in GitHub Pages deploy)
-quarto publish gh-pages
+quarto preview   # local preview with live reload
+quarto render    # build to _site/
 ```
 
-Auto-deploy also triggers on every push to `main` via `.github/workflows/`.
+Deploy = commit and push to `main`; the GitHub Action renders and publishes.
 
 ---
 
-## Important Notes for AI Assistants
+## Notes for AI Assistants
 
-- **`_site/` is auto-generated** — never edit files there directly; edit `.qmd` source files instead
-- **Nav items are toggled by commenting/uncommenting** in `_quarto.yml` — the `.qmd` files always exist; visibility is controlled in the config
-- **"Problems I'm Exploring" is intentionally hidden** — `problems.qmd` exists and is intact; just commented out of the nav
-- **Projects 2–6 are placeholder files** — they exist in `projects/` but are commented out of the nav until content is ready
-- **Font Awesome is loaded via CDN** in `_quarto.yml` under `include-in-header` — required for LinkedIn/GitHub icons and project page icons
-- **Theme is Cosmo** — Bootstrap-based; `styles.css` overrides it with the teal palette; avoid fighting Bootstrap specificity without `!important` where needed
+- Edit `.qmd` / `custom.scss` / `_quarto.yml`, never `_site/`
+- Nav visibility is controlled by commenting/uncommenting in `_quarto.yml`; the `.qmd` files always exist
+- Bio facts appear on both `index.qmd` and `about.qmd` — keep them in sync when editing either
+- Project copy is written in first person, plain and specific (real numbers, honest "what I'd do differently"). Match that voice.

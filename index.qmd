@@ -9,7 +9,7 @@ title-block-banner: false
 
 <h1>Adam Cottrell</h1>
 
-<h2>Product Management Intern at DetailPage · BYU Strategic Management, Product Management track</h2>
+<p class="hero-tagline"><strong>Product Management Intern at DetailPage</strong><br>BYU Strategic Management, Product Management track</p>
 
 <a href="https://www.linkedin.com/in/adam-cottrell-759344265/" class="btn btn-outline-primary btn-sm" target="_blank">
   <i class="fab fa-linkedin"></i> LinkedIn

@@ -136,13 +136,12 @@ main.content {
 .hero-tagline {
   font-size: 1.1rem;
   line-height: 1.5;
-  color: var(--ink-muted);
+  color: var(--ink);
   margin: 0 auto 2rem;
 }
 
 .hero-tagline strong {
   font-weight: 500;
-  color: var(--ink);
 }
 
 body:has(.hero-banner) #title-block-header,

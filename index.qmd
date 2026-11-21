@@ -9,6 +9,8 @@ title-block-banner: false
 
 <h1>Adam Cottrell</h1>
 
+<h2>Product Management Intern at DetailPage · BYU Strategic Management, Product Management track</h2>
+
 <a href="https://www.linkedin.com/in/adam-cottrell-759344265/" class="btn btn-outline-primary btn-sm" target="_blank">
   <i class="fab fa-linkedin"></i> LinkedIn
 </a>
@@ -21,21 +23,24 @@ title-block-banner: false
 
 :::
 
-## Turning Strategy Into Execution
+## From Problem to Shipped Product
 
-I am a Strategic Management student at BYU's Marriott School of Business with a strong interest in product, program, and project management. My background centers on coordinating people, priorities, and data to execute complex work. I enjoy roles where structure, planning, and follow-through turn ideas into tangible results.
+I'm a senior in BYU Marriott's Strategic Management program on the Product Management track, and a Product Management Intern at DetailPage. The part of product work I enjoy most is where a fuzzy problem becomes a clear scope, and that scope becomes something people actually use.
 
 ## Background
 
-Through leadership roles managing teams of 20 or more, setting KPIs, and tracking progress across multiple initiatives, I have developed a disciplined approach to planning and execution. I am comfortable working cross-functionally, communicating status clearly, and using data to inform decisions. I am especially interested in work at the intersection of strategy and execution, where good program management enables teams to move faster and with more clarity. Most recently, I interned on State Farm's Property Express claims team, where I resolved 231 claims and authorized over $550,000 in payments, and earned a full-time return offer.
+At DetailPage, I work with our CTO and PM to scope features for OptiPage: defining the problem, writing the PRD, and building MVP mockups that engineering builds from. The Returns tab I scoped is now in development. I also build internal tools on our telemetry data (records of how customers use the product) to give the team a clearer view of product usage.
 
-## What You'll Find Here
+On my own time, I find problems, scope them, and ship the fix using AI-assisted development. Four of those products are below, including one I shut down when feasibility testing showed the data it depended on wasn't available.
 
-This site is where I share projects I'm working on and document what I'm learning. You'll find examples of my work in strategic management, analytics, and development, things I've built to solve real problems or explore ideas I find interesting.
+Before product work, I led teams of 20+ volunteers and directed 25,000 inquiry responses across 200 volunteers, doubling our KPIs. I interned at State Farm, where I resolved 231 claims and authorized over $550,000 in payments. I'm currently head TA for STRAT 392, coordinating grading across 3 sections and 200 students.
 
 ## Skills
 
-My work draws on strong analytical skills, including advanced Excel, SQL, R, and AI application development, alongside a focus on clear communication and coordination.
+- **Product:** PRDs, MVP scoping and mockups, user testing, feasibility testing, KPI analysis
+- **Technical:** SQL, Python, R, JavaScript, React, Supabase, Firebase, Vercel, Tableau, Excel
+- **AI-assisted development:** Claude Code, with 4 shipped apps
+- **Languages:** Spanish (ACTFL Advanced High)
 
 ## Featured Projects
 

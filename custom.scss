@@ -140,10 +140,6 @@ main.content {
   margin: 0 auto 2rem;
 }
 
-.hero-tagline strong {
-  font-weight: 500;
-}
-
 body:has(.hero-banner) #title-block-header,
 body:has(.hero-banner) > #quarto-content > #quarto-document-content > .quarto-title-block {
   display: none;

@@ -140,6 +140,17 @@ main.content {
   margin: 0 auto 2rem;
 }
 
+.hero-tagline span {
+  display: block;
+  text-wrap: balance;
+}
+
+@media (max-width: 576px) {
+  .hero-tagline {
+    font-size: 0.95rem;
+  }
+}
+
 body:has(.hero-banner) #title-block-header,
 body:has(.hero-banner) > #quarto-content > #quarto-document-content > .quarto-title-block {
   display: none;

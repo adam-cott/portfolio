@@ -295,3 +295,4 @@ code {
 }
 
 html, body { overflow-x: clip; }
+#quarto-document-content:has(> .hero-banner) { padding-top: 0; }
